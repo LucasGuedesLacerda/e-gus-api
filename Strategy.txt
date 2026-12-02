@@ -34,8 +34,8 @@ Rodando e Validando
 - Rodar: .\mvnw.cmd spring-boot:run
 - Se o servidor já estiver rodando, reinicie para carregar a refatoração.
 - Certifique-se das variáveis:
-  - setx DB_USER "postgres.mgjzcnaijbeyrkojudlz"
-  - setx DB_PASSWORD "Charmande3642"
+  - setx DB_USER 
+  - setx DB_PASSWORD
   - Ou passe via argumentos: -Dspring-boot.run.arguments="--spring.datasource.username=...,--spring.datasource.password=..."
 
 
